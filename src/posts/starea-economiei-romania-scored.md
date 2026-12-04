@@ -60,4 +60,4 @@ The same habits that matter when a wrong number dispatches a battery or prices a
 
 ## Try it
 
-Open [Starea Economiei](https://apps.eloquentix.com/stareaeconomiei). Take the quiz first, then check your personal inflation. There is an English toggle in the top right.
+Open [apps.eloquentix.com/stareaeconomiei](https://apps.eloquentix.com/stareaeconomiei). Take the quiz first, then check your personal inflation. There is an English toggle in the top right.
