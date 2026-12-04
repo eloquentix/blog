@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "0 5 * * *"   # daily rebuild so future-dated posts publish on their date
 
 concurrency:
   group: deploy

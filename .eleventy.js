@@ -25,9 +25,12 @@ module.exports = function (eleventyConfig) {
   // Absolute URL helper
   eleventyConfig.addFilter("absUrl", (path) => new URL(path, SITE_URL).toString());
 
-  // Posts collection, newest first
+  // Posts collection, newest first (scheduled posts excluded)
   eleventyConfig.addCollection("posts", (collection) =>
-    collection.getFilteredByGlob("src/posts/*.md").sort((a, b) => b.date - a.date)
+    collection
+      .getFilteredByGlob("src/posts/*.md")
+      .filter((p) => p.date.getTime() <= Date.now()) // future-dated = scheduled, not yet published
+      .sort((a, b) => b.date - a.date)
   );
 
   return {
